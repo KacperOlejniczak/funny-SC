@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🇵🇱 Polski System Kredytu Społecznego</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="propaganda-banner">
+        <marquee scrollamount="3">⚠️ UWAGA: To jest aplikacja satyryczna. Żaden kredyt społeczny nie został naruszony podczas tworzenia tej strony. ⚠️</marquee>
+    </div>
+
+    <header>
+        <div class="emblem">🦅</div>
+        <h1>POLSKI SYSTEM<br>KREDYTU SPOŁECZNEGO</h1>
+        <p class="subtitle">Ministerstwo Dobrego Zachowania i Patriotycznego Porządku</p>
+        <p class="decree">Dekret nr 2137/42 z dnia 1 kwietnia 2026 r.</p>
+    </header>
+
+    <main>
+        <!-- Score Display -->
+        <section class="score-section">
+            <div class="score-card">
+                <h2>Twój Wynik Obywatelski</h2>
+                <div class="score-display">
+                    <div class="score-circle" id="scoreCircle">
+                        <span class="score-number" id="scoreNumber">1000</span>
+                        <span class="score-label">punktów</span>
+                    </div>
+                </div>
+                <div class="rank-badge" id="rankBadge">
+                    <span class="rank-icon" id="rankIcon">🏅</span>
+                    <span class="rank-text" id="rankText">Wzorowy Obywatel</span>
+                </div>
+                <div class="score-bar-container">
+                    <div class="score-bar" id="scoreBar"></div>
+                </div>
+                <p class="score-range">0 (Zdrajca Pieroga) ← → 2000 (Bohater Narodowy)</p>
+            </div>
+        </section>
+
+        <!-- Actions -->
+        <section class="actions-section">
+            <h2>📋 Raportuj Swoje Zachowanie</h2>
+            <p class="section-desc">Wybierz czynności, które wykonałeś/aś dzisiaj:</p>
+
+            <div class="category">
+                <h3>🟢 Zachowania Patriotyczne (+punkty)</h3>
+                <div class="actions-grid" id="positiveActions"></div>
+            </div>
+
+            <div class="category">
+                <h3>🔴 Zachowania Antyspołeczne (-punkty)</h3>
+                <div class="actions-grid" id="negativeActions"></div>
+            </div>
+        </section>
+
+        <!-- History -->
+        <section class="history-section">
+            <h2>📜 Rejestr Zachowań</h2>
+            <div class="history-list" id="historyList">
+                <p class="empty-history">Brak zarejestrowanych zachowań. Zacznij raportować, Obywatelu!</p>
+            </div>
+            <button class="reset-btn" id="resetBtn">🗑️ Wyczyść historię (koszt: -50 pkt za próbę ukrycia przeszłości)</button>
+        </section>
+
+        <!-- Privileges -->
+        <section class="privileges-section">
+            <h2>🎖️ Twoje Przywileje i Kary</h2>
+            <div class="privileges-list" id="privilegesList"></div>
+        </section>
+
+        <!-- Leaderboard -->
+        <section class="leaderboard-section">
+            <h2>🏆 Tablica Chwały Sąsiadów</h2>
+            <div class="leaderboard" id="leaderboard"></div>
+        </section>
+
+        <!-- Fun Facts -->
+        <section class="facts-section">
+            <h2>📢 Komunikat Dnia</h2>
+            <div class="fact-card" id="dailyFact"></div>
+            <button class="fact-btn" id="newFactBtn">🔄 Nowy komunikat</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Ministerstwo Dobrego Zachowania i Patriotycznego Porządku</p>
+        <p>Aplikacja satyryczna — nie stanowi porady prawnej, moralnej ani kulinarnej.</p>
+        <p class="footer-small">Wszelkie podobieństwo do istniejących systemów jest całkowicie zamierzone i bardzo śmieszne.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
